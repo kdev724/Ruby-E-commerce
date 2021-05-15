@@ -1,4 +1,5 @@
-class ProductsController < ApplicationController
+class ProductsController < InheritedResources::Base
+
   def index
     @products = Product.all
   end
@@ -7,10 +8,11 @@ class ProductsController < ApplicationController
     def show
       @products = Product.find(params[:id])
     end
-    private
+
   
-    # Only allow a list of trusted parameters through.
+    private
     def product_params
-      params.require(:product).permit(:categoryname, :brandname,:name,:rate)
+      params.require(:product).permit(:name, :store_id, :category_id, :price, :rate, :quantity)
     end
+
 end

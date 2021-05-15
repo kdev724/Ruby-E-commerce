@@ -2,14 +2,16 @@
 
 one:
   name: MyString
-  categoryname: MyString
-  brandname: MyString
-  rate: 1
-  storeid: 1
+  store: one
+  category: one
+  price: 1.5
+  rate: 1.5
+  quantity: 1
 
 two:
   name: MyString
-  categoryname: MyString
-  brandname: MyString
-  rate: 1
-  storeid: 1
+  store: two
+  category: two
+  price: 1.5
+  rate: 1.5
+  quantity: 1
