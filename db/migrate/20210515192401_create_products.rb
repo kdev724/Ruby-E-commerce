@@ -8,7 +8,6 @@ class CreateProducts < ActiveRecord::Migration[5.2]
       t.float :price
       t.float :rate
       t.integer :quantity
-
       t.timestamps
     end
   end
