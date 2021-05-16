@@ -1,8 +1,13 @@
 class ProductsController < InheritedResources::Base
 
   def index
+    @products = Product.all
+    end
     
-  end
+    
+    def show
+    @products = Product.find(params[:id])
+    end
 
   private
 
